@@ -5,24 +5,24 @@
     {
       "chipFamily": "ESP32-S3",
       "board": "m5atoms3-lite",
-      "sha256": "cb836c8db771f324a21c78c4c2a0491c9504e46fcaa07707165e92f00b500c37",
+      "sha256": "42401318ce881f86b6d5db29297c3420ee40ae768beae27fa13a1c7ff23fd233",
       "parts": [
         {
           "path": "m5atoms3lite.bin",
           "offset": 0,
-          "sha256": "cb836c8db771f324a21c78c4c2a0491c9504e46fcaa07707165e92f00b500c37"
+          "sha256": "42401318ce881f86b6d5db29297c3420ee40ae768beae27fa13a1c7ff23fd233"
         }
       ]
     },
     {
       "chipFamily": "ESP32-C6",
       "board": "nanoc6",
-      "sha256": "5c3207fbcb2f3d97161abd039a12bae326f36ac7dc7e3e42581e0c516db688c1",
+      "sha256": "ae91fe6dd0d64ec915801c5b2b99303f75c38c76bf30efa04e93b16591d506fc",
       "parts": [
         {
           "path": "nanoc6.bin",
           "offset": 0,
-          "sha256": "5c3207fbcb2f3d97161abd039a12bae326f36ac7dc7e3e42581e0c516db688c1"
+          "sha256": "ae91fe6dd0d64ec915801c5b2b99303f75c38c76bf30efa04e93b16591d506fc"
         }
       ]
     }
