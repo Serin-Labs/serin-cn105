@@ -124,11 +124,11 @@ configs pin ESP-IDF 5.5.5. Its separate Python environment is constrained by
 [`requirements-idf.lock`](requirements-idf.lock) through `PIP_CONSTRAINT` during
 compilation. CI starts with fresh environments and verifies both installed
 package sets against their locks before accepting the build. The external
-components use these tested revisions:
+components are pinned to these revisions:
 
 | Component | Revision |
 | --- | --- |
-| MitsubishiCN105ESPHome | `5250ba782c261ae98fe54abd2475ae7ea7836475` |
+| MitsubishiCN105ESPHome | `57b2e171db20841ed655c3e419381c216b69fb9a` |
 | serin-link-core | `290f2a6d8946bed179231559800f8d5f742bc6f4` (`v0.1.5`) |
 
 Shared YAML uses relative `!include` paths, so local builds and dashboard
