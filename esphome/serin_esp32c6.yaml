@@ -41,7 +41,7 @@ dashboard_import:
   import_full_config: false
 
 external_components:
-  - source: github://echavet/MitsubishiCN105ESPHome@5250ba782c261ae98fe54abd2475ae7ea7836475
+  - source: github://echavet/MitsubishiCN105ESPHome@57b2e171db20841ed655c3e419381c216b69fb9a
   - source: github://Serin-Labs/serin-link-core@290f2a6d8946bed179231559800f8d5f742bc6f4
     components: [serin_link]
 
