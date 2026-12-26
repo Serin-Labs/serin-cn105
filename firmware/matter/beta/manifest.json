@@ -1,29 +1,29 @@
 {
-  "name": "Mitsubishi Matter Controller",
-  "version": "0.7.0-beta.3",
+  "name": "Mitsubishi CN105 Universal",
+  "version": "0.7.0-beta.4",
   "channel": "beta",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "board": "m5atoms3-lite",
-      "sha256": "7aa582545348dfbe3af12f9f713c95027f4e403db6c1dcf977e8bf4f2934b9da",
+      "sha256": "796451f211fd022ee72953fa781d7377d8412d1cc3d0e74bed0fa3ec516569f1",
       "parts": [
-        { "path": "m5atoms3-lite/bootloader.bin", "offset": 0, "sha256": "972ce02f0b6f2d938f3aa0d0069c671bdb2fbbd214d721ba7c6d5d790b9e43e5" },
+        { "path": "m5atoms3-lite/bootloader.bin", "offset": 0, "sha256": "072270123ce2eeae90030bfe9be864df02f4732863ae62e4cc38209fac4e4e0c" },
         { "path": "m5atoms3-lite/partitions.bin", "offset": 32768, "sha256": "a0fea32a0eb98e2cd8e8b50cf87f340853652db153512c593660f4088294bada" },
         { "path": "m5atoms3-lite/boot_app0.bin", "offset": 61440, "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f" },
-        { "path": "m5atoms3-lite/firmware.bin", "offset": 131072, "sha256": "7aa582545348dfbe3af12f9f713c95027f4e403db6c1dcf977e8bf4f2934b9da" }
+        { "path": "m5atoms3-lite/firmware.bin", "offset": 131072, "sha256": "796451f211fd022ee72953fa781d7377d8412d1cc3d0e74bed0fa3ec516569f1" }
       ]
     },
     {
       "chipFamily": "ESP32-C6",
       "board": "nanoc6",
-      "sha256": "256cf367c7844d1f81d5e1f4dd49d10f2b46fcb94a57c7e097778d67408f2376",
+      "sha256": "ec39896d6ed70eb9dfb0fe590ef637089dd942ce623fb2bc01aa942cab51404f",
       "parts": [
-        { "path": "nanoc6/bootloader.bin", "offset": 0, "sha256": "52dfdde83b6d09fe020402a1d5eb92f67a45ea12fceda97e4f5baa5a7cb00fcd" },
+        { "path": "nanoc6/bootloader.bin", "offset": 0, "sha256": "4a812d2fbd571b4dd54d78ccc5d49ccdde6ee7c631239301701dba1a89f3ccec" },
         { "path": "nanoc6/partitions.bin", "offset": 32768, "sha256": "155945ca669943a19fd49e2fe5be71f72d717d5d500eb49d0e804491372ab60b" },
         { "path": "nanoc6/boot_app0.bin", "offset": 61440, "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f" },
-        { "path": "nanoc6/firmware.bin", "offset": 131072, "sha256": "256cf367c7844d1f81d5e1f4dd49d10f2b46fcb94a57c7e097778d67408f2376" }
+        { "path": "nanoc6/firmware.bin", "offset": 131072, "sha256": "ec39896d6ed70eb9dfb0fe590ef637089dd942ce623fb2bc01aa942cab51404f" }
       ]
     }
   ]

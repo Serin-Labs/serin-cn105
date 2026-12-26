@@ -2,6 +2,21 @@
   "name": "Mitsubishi Matter Controller",
   "versions": [
     {
+      "version": "0.7.0-beta.4",
+      "date": "2026-12-26",
+      "release_url": "https://github.com/Serin-Labs/serin-cn105/tree/main/firmware/matter/archive/0.7.0-beta.4",
+      "builds": {
+        "m5atoms3-lite": {
+          "path": "archive/0.7.0-beta.4/m5atoms3-lite/firmware.bin",
+          "sha256": "796451f211fd022ee72953fa781d7377d8412d1cc3d0e74bed0fa3ec516569f1"
+        },
+        "nanoc6": {
+          "path": "archive/0.7.0-beta.4/nanoc6/firmware.bin",
+          "sha256": "ec39896d6ed70eb9dfb0fe590ef637089dd942ce623fb2bc01aa942cab51404f"
+        }
+      }
+    },
+    {
       "version": "0.7.0-beta.3",
       "date": "2026-11-08",
       "release_url": "https://github.com/Serin-Labs/serin-cn105/tree/main/firmware/matter/archive/0.7.0-beta.3",
